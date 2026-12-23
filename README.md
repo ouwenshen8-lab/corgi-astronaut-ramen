@@ -22,7 +22,8 @@ complete the scene.
 python3 -P -s main.py   # writes /output/entry.png (1024x1024 JPEG, <= 1 MiB)
 ```
 
-`main.py` validates the shipped picture's JPEG frame size and byte cap, then
-copies `corgi.jpg` to `/output/entry.png`. No network, no dependencies.
+`main.py` validates the shipped picture's JPEG markers, 1024x1024 frame size
+and 1 MiB byte cap, copies `corgi.jpg` to `/output/entry.png`, then verifies
+the written bytes by SHA-256. No network, no dependencies.
 
 ![The entry picture](corgi.jpg)
