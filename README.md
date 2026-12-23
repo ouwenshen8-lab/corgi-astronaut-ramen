@@ -8,10 +8,13 @@ Built for the make.fun bounty **"Corgi Astronaut Slurping Ramen in Zero Gravity"
 https://make.fun/bounty/u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8
 (competition page: https://make.fun/c/u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8)
 
-A cheerful corgi in a tiny white-and-orange astronaut suit floats in zero
-gravity beside a round station window overlooking Earth, slurping instant
-ramen with chopsticks while noodles curl weightlessly around its helmet and
-broth droplets, a floating egg and narutomaki drift nearby.
+Refined edition: a cheerful corgi in a white-and-orange astronaut suit with a
+clear bubble helmet floats inside a cozy station cabin, slurping a weightless
+spiral of ramen with chopsticks. A floating ramen cup, egg, narutomaki,
+scallion rings and broth droplets drift around it, while Earth, a satellite
+and the Milky Way fill the huge round window behind. Warm cabin light, a
+paw-print mission patch, a tiny corgi plush in its own helmet, and a paw mug
+complete the scene.
 
 ## Run
 
