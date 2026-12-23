@@ -85,7 +85,8 @@ def main():
         written = fh.read()
     if hashlib.sha256(written).hexdigest() != digest:
         raise OSError("written entry.png does not match the source image")
-    print(f"wrote {DEST}: {width}x{height}, {len(data)} bytes, "
+    print(f"wrote {DEST}: {width}x{height}, {len(data)} bytes "
+          f"({len(data) / MAX_BYTES:.1%} of the 1 MiB cap), "
           f"sha256 {digest[:16]}...")
     return 0
 
